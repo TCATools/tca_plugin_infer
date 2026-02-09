@@ -1,0 +1,11 @@
+[
+  {
+    "path": "/projects/tca_plugin_p3c/test/src/EmptyControlStatement.java",
+    "rule": "rulesets/java/ali-comment.xml/CommentsMustBeJavadocFormatRule",
+    "msg": "\n\u7c7b\u3010EmptyControlStatement\u3011\u5fc5\u987b\u4f7f\u7528javadoc\u5f62\u5f0f\u7684\u6ce8\u91ca\nCommentsMustBeJavadocFormatRule",
+    "line": 4,
+    "column": 8,
+    "end_line": 4,
+    "end_column": 1
+  }
+]
